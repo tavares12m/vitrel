@@ -232,7 +232,7 @@
     </div>
 
     <div class="flex items-center gap-2">
-      <a data-wa data-msg="[VITREL] Olá! Quero um orçamento de site com a Vitrel."href="https://wa.me/5511917911648" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm hidden sm:inline-flex">
+      <a data-wa data-msg="[VITREL] Olá! Quero um orçamento de site com a Vitrel."href="https://wa.me/5511917911648?s=t" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm hidden sm:inline-flex">
 
         <i data-lucide="message-circle" class="h-4 w-4"></i> Orçamento
       </a>
@@ -248,7 +248,7 @@
     <a href="#portfolio" class="nav-link block !py-3">Portfólio</a>
     <a href="#processo" class="nav-link block !py-3">Processo</a>
     <a href="#faq" class="nav-link block !py-3">FAQ</a>
-    <a data-wa data-msg="Olá! Quero um orçamento de site com a Vitrel." href="https://wa.me/5511917911648" target="_blank" rel="noopener noreferrer" class="btn btn-wa mt-2 w-full">
+    <a data-wa data-msg="[VITREL] Olá! Quero um orçamento de site com a Vitrel." href="https://wa.me/5511917911648?s=t" target="_blank" rel="noopener noreferrer" class="btn btn-wa mt-2 w-full">
       <i data-lucide="message-circle" class="h-4 w-4"></i> Pedir orçamento no WhatsApp
     </a>
   </div>
@@ -275,7 +275,7 @@
         </p>
 
         <div class="reveal mt-8 flex flex-col gap-3 sm:flex-row" style="--d:.24s">
-          <a data-wa data-msg="Olá! Quero criar um site para a minha empresa com a Vitrel." href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="btn btn-wa">
+          <a data-wa data-msg="[VITREL] Olá! Quero criar um site para a minha empresa com a Vitrel." href="https://wa.me/5511917911648?s=t" target="_blank" rel="noopener noreferrer" class="btn btn-wa">
             <i data-lucide="message-circle" class="h-5 w-5"></i> Falar no WhatsApp
           </a>
           <a href="#portfolio" class="btn btn-glass">
@@ -386,7 +386,7 @@
         </ul>
         <div class="mt-auto pt-8">
           <p class="mb-3 text-xs text-white/55">Valor sob orçamento</p>
-          <a data-wa data-msg="Olá! Quero um orçamento do Site Essencial (landing page) com a Vitrel." href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="btn btn-wa w-full">
+          <a data-wa data-msg="[VITREL] Olá! Quero um orçamento do Site Essencial (landing page) com a Vitrel." href="https://wa.me/5511917911648?s=t" target="_blank" rel="noopener noreferrer" class="btn btn-wa w-full">
             <i data-lucide="message-circle" class="h-4 w-4"></i> Pedir orçamento
           </a>
         </div>
@@ -409,7 +409,7 @@
         </ul>
         <div class="mt-auto pt-8">
           <p class="mb-3 text-xs text-white/55">Valor sob orçamento</p>
-          <a data-wa data-msg="Olá! Quero um orçamento do Site Institucional com a Vitrel." href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="btn btn-wa w-full">
+          <a data-wa data-msg="[VITREL] Olá! Quero um orçamento do Site Institucional com a Vitrel." href="https://wa.me/5511917911648" target="_blank" rel="noopener noreferrer" class="btn btn-wa w-full">
             <i data-lucide="message-circle" class="h-4 w-4"></i> Pedir orçamento
           </a>
         </div>
@@ -432,7 +432,7 @@
         </ul>
         <div class="mt-auto pt-8">
           <p class="mb-3 text-xs text-white/55">Valor sob orçamento</p>
-          <a data-wa data-msg="Olá! Quero um orçamento de um Site Sob Medida com a Vitrel." href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="btn btn-wa w-full">
+          <a data-wa data-msg="[VITREL] Olá! Quero um orçamento de um Site Sob Medida com a Vitrel." href="https://wa.me/5511917911648?s=t" target="_blank" rel="noopener noreferrer" class="btn btn-wa w-full">
             <i data-lucide="message-circle" class="h-4 w-4"></i> Pedir orçamento
           </a>
         </div>
@@ -610,7 +610,7 @@
       <h2 class="font-display text-3xl font-bold tracking-tight sm:text-4xl">Vamos tirar o seu site do papel?</h2>
       <p class="mx-auto mt-4 max-w-xl text-white/72">Conte sua ideia pelo WhatsApp e receba um orçamento sob medida, sem compromisso.</p>
       <div class="mt-8 flex justify-center">
-        <a data-wa data-msg="Olá! Quero conversar sobre um site para a minha empresa com a Vitrel." href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="btn btn-wa">
+        <a data-wa data-msg="[VITREL] Olá! Quero conversar sobre um site para a minha empresa com a Vitrel." href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="btn btn-wa">
           <i data-lucide="message-circle" class="h-5 w-5"></i> Chamar no WhatsApp
         </a>
       </div>
@@ -1130,5 +1130,19 @@
   if (window.lucide && typeof window.lucide.createIcons === 'function') { window.lucide.createIcons(); }
 })();
 </script>
+</body>
+
+    <!-- seu código acima -->
+
+  <script>
+    (function () {
+      var numero = '5511917911648';
+      var base = 'https:/' + '/wa.me/';
+      document.querySelectorAll('a[data-wa]').forEach(function (el) {
+        var msg = el.getAttribute('data-msg') || '[VITREL] Olá! Quero um orçamento de site com a Vitrel.';
+        el.setAttribute('href', base + numero + '?text=' + encodeURIComponent(msg));
+      });
+    })();
+  </script>
 </body>
 </html>

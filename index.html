@@ -1130,19 +1130,11 @@
   if (window.lucide && typeof window.lucide.createIcons === 'function') { window.lucide.createIcons(); }
 })();
 </script>
-</body>
-
-    <!-- seu código acima -->
-
   <script>
-    (function () {
-      var numero = '5511917911648';
-      var base = 'https:/' + '/wa.me/';
-      document.querySelectorAll('a[data-wa]').forEach(function (el) {
-        var msg = el.getAttribute('data-msg') || '[VITREL] Olá! Quero um orçamento de site com a Vitrel.';
-        el.setAttribute('href', base + numero + '?text=' + encodeURIComponent(msg));
-      });
-    })();
-  </script>
+  document.querySelectorAll('a[data-wa]').forEach(function (el) {
+    var msg = el.getAttribute('data-msg') || '[VITREL] Olá! Quero um orçamento de site com a Vitrel.';
+    el.href = 'https://wa.me' + encodeURIComponent(msg);
+  });
+</script>
 </body>
-</html>
+

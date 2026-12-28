@@ -222,6 +222,24 @@
   .legal strong{color:#fff}
   .toast-in{animation:bannerIn .5s var(--ease) both}
 
+  /* ───────── Grade do portfólio: 1 coluna (celular), 2 (tablet), 4 (desktop) ───────── */
+  #portfolio .portfolio-grid{display:grid;grid-template-columns:1fr;align-items:stretch}
+  #portfolio .portfolio-grid > article{display:flex;flex-direction:column}
+  /* Empurra o link e o botão para o rodapé do card */
+  #portfolio .portfolio-grid > article > div:last-child > p:last-of-type{margin-bottom:1rem}
+  #portfolio .portfolio-grid > article > div:last-child > a:first-of-type{margin-top:auto}
+  @media (min-width:768px){
+    #portfolio .portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media (min-width:1100px){
+    #portfolio{max-width:1360px;margin-left:auto;margin-right:auto}
+    #portfolio .portfolio-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  }
+  /* Desktop estreito: as etiquetas do topo do card ficam uma sob a outra, sem quebrar o texto */
+  @media (min-width:1100px) and (max-width:1199.98px){
+    #portfolio .portfolio-grid > article > div:last-child > div:first-child{flex-direction:column;align-items:flex-start}
+  }
+
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
     *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
@@ -477,7 +495,7 @@
       <p class="reveal mt-4 text-white/70" style="--d:.12s">Projetos demonstrativos criados para mostrar estilo, estrutura e acabamento. Eles ilustram o nosso padrão de qualidade.</p>
     </div>
 
-    <div class="mt-14 grid gap-6 md:grid-cols-3">
+    <div class="portfolio-grid mt-14 grid gap-6">
       <!-- Projeto 1 -->
 <article class="glass hoverable reveal flex flex-col rounded-3xl p-4" style="--d:.04s">
   <div class="mock">
@@ -552,7 +570,7 @@
 
 
       <!-- Projeto 4 -->
-<article class="glass hoverable reveal flex flex-col rounded-3xl p-4 md:col-start-2" style="--d:.04s">
+<article class="glass hoverable reveal flex flex-col rounded-3xl p-4" style="--d:.04s">
   <div class="mock">
     <div class="mock-bar"><i></i><i></i><i></i><span>barbearia.exemplo</span></div>
     <div class="mock-body">
